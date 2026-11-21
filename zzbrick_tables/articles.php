@@ -65,7 +65,7 @@ $zz['fields'][3]['title'] = 'Title';
 $zz['fields'][3]['field_name'] = 'title';
 $zz['fields'][3]['type'] = 'text';
 $zz['fields'][3]['link'] = [
-	'area' => 'news_article',
+	'route' => 'news_article',
 	'fields' => ['identifier']
 ];
 $zz['fields'][3]['typo_cleanup'] = true;

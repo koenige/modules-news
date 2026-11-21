@@ -87,6 +87,6 @@ $zz['subselect']['sql'] = 'SELECT /*_PREFIX_*/articles.article_id
 $zz['subselect']['sql_ignore'][] = 'identifier';
 $zz['subselect']['concat_rows'] = ', ';
 $zz['unless']['export_mode']['subselect']['field_link'][0] = [
-	'area' => 'contacts_profile[person]',
+	'route' => 'contacts_profile[person]',
 	'fields' => ['identifier']
 ];

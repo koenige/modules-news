@@ -34,7 +34,7 @@ $zz['fields'][3]['field_name'] = 'issue';
 $zz['fields'][3]['type'] = 'text';
 $zz['fields'][3]['typo_cleanup'] = true;
 $zz['fields'][3]['link'] = [
-	'area' => 'news_issue',
+	'route' => 'news_issue',
 	'fields' => ['identifier']
 ];
 

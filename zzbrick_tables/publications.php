@@ -28,7 +28,7 @@ $zz['fields'][3]['list_prefix'] = '<strong>';
 $zz['fields'][3]['list_suffix'] = '</strong>';
 $zz['fields'][3]['list_append_next'] = true;
 $zz['fields'][3]['link'] = [
-	'area' => 'news_publication_internal',
+	'route' => 'news_publication_internal',
 	'fields' => ['identifier']
 ];
 
