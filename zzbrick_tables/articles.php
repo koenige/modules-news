@@ -215,9 +215,10 @@ if (wrap_package('events')) {
 $zz['fields'][25]['title'] = 'Publication';
 $zz['fields'][25]['field_name'] = 'publication_id';
 $zz['fields'][25]['type'] = 'select';
-$zz['fields'][25]['sql'] = 'SELECT publication_id, publication
+$zz['fields'][25]['sql'] = 'SELECT publication_id, publication, parameters
 	FROM /*_PREFIX_*/publications
 	ORDER BY /*_PREFIX_*/publications.sequence, /*_PREFIX_*/publications.publication';
+$zz['fields'][25]['sql_ignore'] = ['parameters'];
 $zz['fields'][25]['display_field'] = 'publication_title';
 $zz['fields'][25]['hide_in_list'] = true;
 $zz['fields'][25]['placeholder'] = true;
@@ -247,6 +248,8 @@ $zz['fields'][9]['identifier']['concat'] = '/';
 $zz['fields'][9]['hide_in_list'] = true;
 $zz['fields'][9]['if'][8]['identifier']['prefix'] = 'news/';
 $zz['fields'][9]['if'][8]['fields'] = ['date'];
+$zz['fields'][9]['read_parameters'] = 'publication_id';
+$zz['fields'][9]['merge_parameters'] = ['identifier', 'fields'];
 
 $zz['fields'][99]['field_name'] = 'last_update';
 $zz['fields'][99]['type'] = 'timestamp';
