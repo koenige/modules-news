@@ -124,44 +124,6 @@ if (wrap_package('newsletters')) {
 	$zz['fields'][5]['if'][2] = [];
 }
 
-$zz['fields'][12] = zzform_include('articles-media');
-$zz['fields'][12]['title'] = 'Media';
-$zz['fields'][12]['type'] = 'subtable';
-$zz['fields'][12]['min_records'] = 1;
-$zz['fields'][12]['max_records'] = 40;
-$zz['fields'][12]['hide_in_list'] = true;
-$zz['fields'][12]['form_display'] = 'lines';
-$zz['fields'][12]['sql'] .= ' ORDER BY /*_PREFIX_*/articles.date DESC, sequence';
-$zz['fields'][12]['fields'][2]['type'] = 'foreign_key';
-$zz['fields'][12]['fields'][4]['type'] = 'sequence';
-$zz['fields'][12]['if'][7] = [];
-
-$zz['fields'][11]['title'] = 'Published?';
-$zz['fields'][11]['field_name'] = 'published';
-$zz['fields'][11]['type'] = 'select';
-$zz['fields'][11]['enum'] = ['yes', 'no'];
-$zz['fields'][11]['default'] = 'yes';
-$zz['fields'][11]['class'] = 'hidden640';
-$zz['fields'][11]['hide_in_list'] = true;
-
-if (wrap_category_id('news', 'check')) {
-	$zz['fields'][13] = zzform_include('articles-categories');
-	$zz['fields'][13]['title'] = 'Categories';
-	$zz['fields'][13]['type'] = 'subtable';
-	$zz['fields'][13]['min_records'] = 1;
-	$zz['fields'][13]['max_records'] = 20;
-	$zz['fields'][13]['hide_in_list'] = true;
-	$zz['fields'][13]['form_display'] = 'lines';
-	$zz['fields'][13]['sql'] .= ' WHERE /*_PREFIX_*/articles_categories.type_category_id = /*_ID categories news _*/';
-	$zz['fields'][13]['sql'] .= ' ORDER BY /*_PREFIX_*/articles.date DESC, sequence';
-	$zz['fields'][13]['fields'][2]['type'] = 'foreign_key';
-	$zz['fields'][13]['fields'][4]['type'] = 'sequence';
-	$zz['fields'][13]['separator'] = true;
-	$zz['fields'][13]['if'][4] = [];
-	if (!empty($brick['local_settings']['news_category_required']))
-		$zz['fields'][13]['min_records_required'] = 1;
-}
-
 /*
 $zz['fields'][5]['title'] = 'Ext. Link';
 $zz['fields'][5]['field_name'] = 'direct_link';
@@ -183,7 +145,17 @@ $zz['fields'][6]['typo_cleanup'] = true;
 $zz['fields'][6]['replace_substrings'] = wrap_setting('replace_substrings');
 $zz['fields'][6]['if'][1] = [];
 
-$zz['fields'][23] = [];
+$zz['fields'][12] = zzform_include('articles-media');
+$zz['fields'][12]['title'] = 'Media';
+$zz['fields'][12]['type'] = 'subtable';
+$zz['fields'][12]['min_records'] = 1;
+$zz['fields'][12]['max_records'] = 40;
+$zz['fields'][12]['hide_in_list'] = true;
+$zz['fields'][12]['form_display'] = 'lines';
+$zz['fields'][12]['sql'] .= ' ORDER BY /*_PREFIX_*/articles.date DESC, sequence';
+$zz['fields'][12]['fields'][2]['type'] = 'foreign_key';
+$zz['fields'][12]['fields'][4]['type'] = 'sequence';
+$zz['fields'][12]['if'][7] = [];
 
 // articles_contacts
 $zz['fields'][40] = [];
@@ -212,6 +184,26 @@ if (wrap_package('events')) {
 	$zz['fields'][22]['if'][10] = [];
 }
 
+if (wrap_category_id('news', 'check')) {
+	$zz['fields'][13] = zzform_include('articles-categories');
+	$zz['fields'][13]['title'] = 'Categories';
+	$zz['fields'][13]['type'] = 'subtable';
+	$zz['fields'][13]['min_records'] = 1;
+	$zz['fields'][13]['max_records'] = 20;
+	$zz['fields'][13]['hide_in_list'] = true;
+	$zz['fields'][13]['form_display'] = 'lines';
+	$zz['fields'][13]['sql'] .= ' WHERE /*_PREFIX_*/articles_categories.type_category_id = /*_ID categories news _*/';
+	$zz['fields'][13]['sql'] .= ' ORDER BY /*_PREFIX_*/articles.date DESC, sequence';
+	$zz['fields'][13]['fields'][2]['type'] = 'foreign_key';
+	$zz['fields'][13]['fields'][4]['type'] = 'sequence';
+	$zz['fields'][13]['separator'] = true;
+	$zz['fields'][13]['if'][4] = [];
+	if (!empty($brick['local_settings']['news_category_required']))
+		$zz['fields'][13]['min_records_required'] = 1;
+}
+
+$zz['fields'][23] = [];
+
 $zz['fields'][25]['title'] = 'Publication';
 $zz['fields'][25]['field_name'] = 'publication_id';
 $zz['fields'][25]['type'] = 'select';
@@ -237,6 +229,14 @@ $zz['fields'][26]['placeholder'] = true;
 $zz['fields'][26]['display_field'] = 'issue_date';
 $zz['fields'][26]['list_format'] = 'wrap_date';
 $zz['fields'][26]['search'] = 'CONCAT(/*_PREFIX_*/publications.publication, ": ", COALESCE(/*_PREFIX_*/issues.issue, /*_PREFIX_*/issues.identifier))';
+
+$zz['fields'][11]['title'] = 'Published?';
+$zz['fields'][11]['field_name'] = 'published';
+$zz['fields'][11]['type'] = 'select';
+$zz['fields'][11]['enum'] = ['yes', 'no'];
+$zz['fields'][11]['default'] = 'yes';
+$zz['fields'][11]['class'] = 'hidden640';
+$zz['fields'][11]['hide_in_list'] = true;
 
 $zz['fields'][9]['field_name'] = 'identifier';
 $zz['fields'][9]['type'] = 'identifier';

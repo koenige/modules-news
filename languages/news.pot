@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- news module\n"
-"POT-Creation-Date: 2026-12-14 11:03+0000\n"
+"POT-Creation-Date: 2026-12-14 11:54+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -42,7 +42,7 @@ msgid "Further Information"
 msgstr ""
 
 #: templates/article.template.txt:94
-#: zzbrick_tables/articles.php:202
+#: zzbrick_tables/articles.php:174
 msgid "Events"
 msgstr ""
 
@@ -208,42 +208,14 @@ msgid "Newsletter Lead"
 msgstr ""
 
 #: zzbrick_tables/articles.php:128
-msgid "Media"
-msgstr ""
-
-#: zzbrick_tables/articles.php:139
-#: zzbrick_tables/issues.php:91
-msgid "Published?"
-msgstr ""
-
-#: zzbrick_tables/articles.php:142
-#: zzbrick_tables/articles.php:329
-#: zzbrick_tables/articles-media.php:81
-#: zzbrick_tables/issues.php:94
-msgid "no"
-msgstr ""
-
-#: zzbrick_tables/articles.php:142
-#: zzbrick_tables/articles.php:328
-#: zzbrick_tables/articles-media.php:81
-#: zzbrick_tables/issues.php:94
-msgid "yes"
-msgstr ""
-
-#: zzbrick_tables/articles.php:149
-#: zzbrick_tables/articles-categories.php
-msgid "Categories"
-msgstr ""
-
-#: zzbrick_tables/articles.php:166
 msgid "Ext. Link"
 msgstr ""
 
-#: zzbrick_tables/articles.php:170
+#: zzbrick_tables/articles.php:132
 msgid "Link to another website to read on."
 msgstr ""
 
-#: zzbrick_tables/articles.php:175
+#: zzbrick_tables/articles.php:137
 #: zzbrick_tables/articles-articles.php:32
 #: zzbrick_tables/articles-categories.php:23
 #: zzbrick_tables/articles-contacts.php:23
@@ -253,7 +225,16 @@ msgstr ""
 msgid "Article"
 msgstr ""
 
-#: zzbrick_tables/articles.php:215
+#: zzbrick_tables/articles.php:149
+msgid "Media"
+msgstr ""
+
+#: zzbrick_tables/articles.php:189
+#: zzbrick_tables/articles-categories.php
+msgid "Categories"
+msgstr ""
+
+#: zzbrick_tables/articles.php:207
 #: zzbrick_tables/articles.php:356
 #: zzbrick_tables/issues.php:23
 #: zzbrick_tables/issues.php:117
@@ -261,9 +242,28 @@ msgstr ""
 msgid "Publication"
 msgstr ""
 
-#: zzbrick_tables/articles.php:227
+#: zzbrick_tables/articles.php:219
 #: zzbrick_tables/issues.php:32
 msgid "Issue"
+msgstr ""
+
+#: zzbrick_tables/articles.php:233
+#: zzbrick_tables/issues.php:91
+msgid "Published?"
+msgstr ""
+
+#: zzbrick_tables/articles.php:236
+#: zzbrick_tables/articles.php:329
+#: zzbrick_tables/articles-media.php:81
+#: zzbrick_tables/issues.php:94
+msgid "no"
+msgstr ""
+
+#: zzbrick_tables/articles.php:236
+#: zzbrick_tables/articles.php:328
+#: zzbrick_tables/articles-media.php:81
+#: zzbrick_tables/issues.php:94
+msgid "yes"
 msgstr ""
 
 #: zzbrick_tables/articles.php:241
