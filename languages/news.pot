@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- news module\n"
-"POT-Creation-Date: 2026-12-14 09:23+0000\n"
+"POT-Creation-Date: 2026-12-14 09:27+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -217,14 +217,14 @@ msgid "Published?"
 msgstr ""
 
 #: zzbrick_tables/articles.php:142
-#: zzbrick_tables/articles.php:325
+#: zzbrick_tables/articles.php:326
 #: zzbrick_tables/articles-media.php:81
 #: zzbrick_tables/issues.php:94
 msgid "no"
 msgstr ""
 
 #: zzbrick_tables/articles.php:142
-#: zzbrick_tables/articles.php:324
+#: zzbrick_tables/articles.php:325
 #: zzbrick_tables/articles-media.php:81
 #: zzbrick_tables/issues.php:94
 msgid "yes"
@@ -253,26 +253,26 @@ msgstr ""
 msgid "Article"
 msgstr ""
 
-#: zzbrick_tables/articles.php:214
-#: zzbrick_tables/articles.php:352
+#: zzbrick_tables/articles.php:215
+#: zzbrick_tables/articles.php:353
 #: zzbrick_tables/issues.php:23
 #: zzbrick_tables/issues.php:117
 #: zzbrick_tables/publications.php:23
 msgid "Publication"
 msgstr ""
 
-#: zzbrick_tables/articles.php:225
+#: zzbrick_tables/articles.php:226
 #: zzbrick_tables/issues.php:32
 msgid "Issue"
 msgstr ""
 
-#: zzbrick_tables/articles.php:239
+#: zzbrick_tables/articles.php:240
 #: zzbrick_tables/issues.php:48
 #: zzbrick_tables/publications.php:71
 msgid "Identifier"
 msgstr ""
 
-#: zzbrick_tables/articles.php:250
+#: zzbrick_tables/articles.php:251
 #: zzbrick_tables/articles-articles.php:74
 #: zzbrick_tables/articles-categories.php:60
 #: zzbrick_tables/articles-contacts.php:61
@@ -281,22 +281,22 @@ msgstr ""
 msgid "Last update"
 msgstr ""
 
-#: zzbrick_tables/articles.php:254
+#: zzbrick_tables/articles.php:255
 #: zzbrick_tables/articles-categories.php:45
 msgid "Type"
 msgstr ""
 
-#: zzbrick_tables/articles.php:300
+#: zzbrick_tables/articles.php:301
 msgid "Year"
 msgstr ""
 
-#: zzbrick_tables/articles.php:314
+#: zzbrick_tables/articles.php:315
 #: zzbrick_tables/articles-categories.php:35
 #: zzbrick_tables/articles-contacts.php:43
 msgid "Category"
 msgstr ""
 
-#: zzbrick_tables/articles.php:320
+#: zzbrick_tables/articles.php:321
 msgid "Published"
 msgstr ""
 

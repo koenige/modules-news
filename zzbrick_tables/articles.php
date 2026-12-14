@@ -209,6 +209,7 @@ if (wrap_package('events')) {
 	$zz['fields'][22]['fields'][2]['type'] = 'foreign_key';
 	$zz['fields'][22]['fields'][4]['type'] = 'sequence';
 	$zz['fields'][22]['separator'] = true;
+	$zz['fields'][22]['if'][10] = [];
 }
 
 $zz['fields'][25]['title'] = 'Publication';
@@ -413,6 +414,13 @@ $zz['conditions'][9]['add']['sql'] = 'SELECT publication_id
 	FROM /*_PREFIX_*/publications
 	WHERE publication_id = ';
 $zz['conditions'][9]['add']['key_field_name'] = 'publication_id';
+
+$zz['conditions'][10]['scope'] = 'record';
+$zz['conditions'][10]['where'] = 'publications.parameters LIKE "%&news_events=0%"';
+$zz['conditions'][10]['add']['sql'] = 'SELECT publication_id
+	FROM /*_PREFIX_*/publications
+	WHERE publication_id = ';
+$zz['conditions'][10]['add']['key_field_name'] = 'publication_id';
 
 $zz['conditions'][3]['scope'] = 'record';
 $zz['conditions'][3]['where'] = '/*_PREFIX_*/articles.published = "no"';

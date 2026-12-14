@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- news module\n"
-"POT-Creation-Date: 2026-10-16 23:35+0000\n"
+"POT-Creation-Date: 2026-12-14 09:27+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -129,157 +129,161 @@ msgid "Use field news_categories.property to set values for categories"
 msgstr ""
 
 #: configuration/settings.cfg:89
+msgid "Hide events subtable when set to 0"
+msgstr ""
+
+#: configuration/settings.cfg:96
 msgid "Show further images as gallery below article"
 msgstr ""
 
-#: configuration/settings.cfg:93
+#: configuration/settings.cfg:100
 msgid "Default image size for news gallery"
 msgstr ""
 
-#: configuration/settings.cfg:98
+#: configuration/settings.cfg:105
 msgid "Default image size for news gallery (x2)"
 msgstr ""
 
-#: configuration/settings.cfg:103
+#: configuration/settings.cfg:110
 msgid "Show a file-type label in the gallery when a preview image or video fails to load"
 msgstr ""
 
-#: configuration/settings.cfg:107
+#: configuration/settings.cfg:114
 msgid "Build article identifier without a year segment"
 msgstr ""
 
-#: configuration/settings.cfg:113
+#: configuration/settings.cfg:120
 msgid "Show Issue + period instead of issue title in breadcrumb"
 msgstr ""
 
-#: configuration/settings.cfg:119
+#: configuration/settings.cfg:126
 msgid "Show year segment in breadcrumbs on issue pages"
 msgstr ""
 
-#: configuration/settings.cfg:126
+#: configuration/settings.cfg:133
 msgid "Link full text to article page, not only title and image"
 msgstr ""
 
-#: configuration/settings.cfg:130
+#: configuration/settings.cfg:137
 msgid "Hide media subtable when set to 0"
 msgstr ""
 
-#: configuration/settings.cfg:136
+#: configuration/settings.cfg:143
 msgid "Hide newsletter lead field when set to 0"
 msgstr ""
 
-#: configuration/settings.cfg:142
+#: configuration/settings.cfg:149
 msgid "Default image size for news overview"
 msgstr ""
 
-#: configuration/settings.cfg:147
+#: configuration/settings.cfg:154
 msgid "Default image size for news overview (x2)"
 msgstr ""
 
-#: configuration/settings.cfg:152
+#: configuration/settings.cfg:159
 msgid "Simple news overview, no links to article pages"
 msgstr ""
 
-#: configuration/settings.cfg:156
+#: configuration/settings.cfg:163
 msgid "Size in px of image for OpenGraph (Facebook, Twitter)"
 msgstr ""
 
-#: configuration/settings.cfg:161
+#: configuration/settings.cfg:168
 msgid "Show full text in overview of articles"
 msgstr ""
 
-#: configuration/settings.cfg:165
+#: configuration/settings.cfg:172
 msgid "Allow to select a different medium than the first in sequence as overview medium for an article"
 msgstr ""
 
-#: configuration/settings.cfg:169
+#: configuration/settings.cfg:176
 msgid "Show “read more”-link below articles"
 msgstr ""
 
-#: configuration/settings.cfg:177
+#: configuration/settings.cfg:184
 msgid "Show abstract/lead of news in search results"
 msgstr ""
 
-#: configuration/settings.cfg:182
+#: configuration/settings.cfg:189
 msgid "Show share links below single article"
 msgstr ""
 
-#: configuration/settings.cfg:187
+#: configuration/settings.cfg:194
 msgid "Short news article, just date and post, no title"
 msgstr ""
 
-#: configuration/settings.cfg:193
+#: configuration/settings.cfg:200
 msgid "Use subtitles for articles (field articles.subtitle)"
 msgstr ""
 
-#: configuration/settings.cfg:200
+#: configuration/settings.cfg:207
 msgid "Display subtitle above headline"
 msgstr ""
 
-#: configuration/settings.cfg:204
+#: configuration/settings.cfg:211
 msgid "Use short titles for articles"
 msgstr ""
 
-#: configuration/settings.cfg:210
+#: configuration/settings.cfg:217
 msgid "Display top navigation line above news"
 msgstr ""
 
-#: configuration/settings.cfg:215
+#: configuration/settings.cfg:222
 msgid "Display date above news if news_top is false"
 msgstr ""
 
-#: configuration/settings.cfg:220
+#: configuration/settings.cfg:227
 msgid "Show top image in news"
 msgstr ""
 
-#: configuration/settings.cfg:225
+#: configuration/settings.cfg:232
 msgid "Size in px of default top image above article"
 msgstr ""
 
-#: configuration/settings.cfg:230
+#: configuration/settings.cfg:237
 msgid "Show links to connected events below news (events module required)"
 msgstr ""
 
-#: configuration/settings.cfg:235
+#: configuration/settings.cfg:242
 msgid "Do not show this article category or publication in the archive"
 msgstr ""
 
-#: configuration/settings.cfg:242
+#: configuration/settings.cfg:249
 msgid "Replace (case sensitive) substrings with other strings, e. g. for common misspellings"
 msgstr ""
 
-#: configuration/settings.cfg:246
+#: configuration/settings.cfg:253
 msgid "Copyright holder in RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:250
+#: configuration/settings.cfg:257
 msgid "Description of the RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:254
+#: configuration/settings.cfg:261
 msgid "Name of editor in RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:258
+#: configuration/settings.cfg:265
 msgid "E-mail address of editor in RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:262
+#: configuration/settings.cfg:269
 msgid "Number of entries in the RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:266
+#: configuration/settings.cfg:273
 msgid "Format description text of RSS entries (articles and events) as if it were an article on webpage"
 msgstr ""
 
-#: configuration/settings.cfg:270
+#: configuration/settings.cfg:277
 msgid "Name of webmaster in RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:274
+#: configuration/settings.cfg:281
 msgid "E-mail address of webmaster in RSS feed"
 msgstr ""
 
-#: configuration/settings.cfg:278
+#: configuration/settings.cfg:285
 msgid "Include events in RSS feed"
 msgstr ""
