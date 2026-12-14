@@ -38,7 +38,8 @@ $zz['fields'][3]['sql'] = 'SELECT contact_id, contact, identifier
 	FROM /*_PREFIX_*/contacts
 	ORDER BY identifier';
 $zz['fields'][3]['display_field'] = 'contact';
-$zz['fields'][3]['add_details'] = 'contacts';
+$zz['fields'][3]['add_details'] = wrap_path('contacts_persons');
+// @todo allow general contacts, too, if needed
 
 $zz['fields'][4]['title'] = 'Category';
 $zz['fields'][4]['field_name'] = 'role_category_id';

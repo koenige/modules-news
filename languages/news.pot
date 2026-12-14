@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- news module\n"
-"POT-Creation-Date: 2026-12-14 09:27+0000\n"
+"POT-Creation-Date: 2026-12-14 10:09+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -275,7 +275,7 @@ msgstr ""
 #: zzbrick_tables/articles.php:251
 #: zzbrick_tables/articles-articles.php:74
 #: zzbrick_tables/articles-categories.php:60
-#: zzbrick_tables/articles-contacts.php:61
+#: zzbrick_tables/articles-contacts.php:62
 #: zzbrick_tables/issues.php:103
 #: zzbrick_tables/publications.php:79
 msgid "Last update"
@@ -292,7 +292,7 @@ msgstr ""
 
 #: zzbrick_tables/articles.php:315
 #: zzbrick_tables/articles-categories.php:35
-#: zzbrick_tables/articles-contacts.php:43
+#: zzbrick_tables/articles-contacts.php:44
 msgid "Category"
 msgstr ""
 
@@ -343,7 +343,7 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: zzbrick_tables/articles-contacts.php:55
+#: zzbrick_tables/articles-contacts.php:56
 msgid "Role"
 msgstr ""
 
